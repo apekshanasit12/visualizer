@@ -1,0 +1,16 @@
+SalesID,Product,Region,Sales,Year
+101,Product A,North,500,2022
+102,Product B,East,600,2022
+103,Product C,West Coast,700,2022
+104,Product D,South,800,2022
+105,Product E,Central,550,2022
+106,Product A,East,520,2022
+107,Product B,North,640,2022
+108,Product C,South,710,2023
+109,Product D,West Coast,830,2023
+110,Product E,North,580,2023
+111,Product A,Central,610,2023
+112,Product B,South,670,2023
+113,Product C,East,720,2023
+114,Product D,Central,860,2023
+115,Product E,West Coast,600,2023
